@@ -11,8 +11,8 @@ STAND = "6. Dezember 2026"
 
 APPS = {
     "provly": {
-        "name": "Provly",
-        "beschreibung": "Provly ist eine App zur Erfassung von Umsätzen und zur Berechnung von Provisionen für Mitarbeiter.",
+        "name": "BarbersProvisly",
+        "beschreibung": "BarbersProvisly ist eine App zur Erfassung von Umsätzen und zur Berechnung von Provisionen für Mitarbeiter.",
         "daten": [
             ("E-Mail-Adresse und Passwort (das Passwort wird von Firebase Authentication nur als Hash gespeichert)", "Registrierung und Anmeldung", "Art. 6 Abs. 1 lit. b DSGVO (Vertrag)"),
             ("Von Ihnen eingegebene Inhalte: Mitarbeiternamen, Tagesumsätze, Provisionssätze, historische Umsätze", "Bereitstellung der App-Funktionen und Synchronisierung zwischen Geräten", "Art. 6 Abs. 1 lit. b DSGVO"),
